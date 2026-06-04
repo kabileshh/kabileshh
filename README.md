@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hi, I'm Kabilesh 👋<br><br>I'm a Computer Science student specializing in Artificial Intelligence with a strong interest in Machine Learning, Computer Vision, and AI-driven applications.<br><br>I enjoy building practical projects, participating in hackathons, and exploring new technologies. My goal is to leverage AI to create solutions that make a meaningful impact.<br><br>🔹 AI & Machine Learning<br>🔹 Computer Vision<br>🔹 Deep Learning<br>🔹 Full-Stack Development<br>🔹 Problem Solving<br><br>Currently seeking opportunities to learn, collaborate, and grow as an AI Engineer.
+#  About Me:
+Hi, I'm Kabilesh <br><br>I'm a Computer Science student specializing in Artificial Intelligence with a strong interest in Machine Learning, Computer Vision, and AI-driven applications.<br><br>I enjoy building practical projects, participating in hackathons, and exploring new technologies. My goal is to leverage AI to create solutions that make a meaningful impact.<br><br>🔹 AI & Machine Learning<br>🔹 Computer Vision<br>🔹 Deep Learning<br>🔹 Full-Stack Development<br>🔹 Problem Solving<br><br>Currently seeking opportunities to learn, collaborate, and grow as an AI Engineer.
 
 
 ## 🌐 Socials:
